@@ -1,0 +1,160 @@
+{
+  "cities": {
+    "dubai": {
+      "name": "Dubai",
+      "city_id": 244520,
+      "country_id": 213,
+      "country_name": "United Arab Emirates",
+      "iata": "DXB",
+      "lat": 25.2048,
+      "lng": 55.2708,
+      "currency": "AED",
+      "hotel_ids": [206, 509]
+    },
+    "delhi": {
+      "name": "Delhi",
+      "city_id": null,
+      "country_id": 105,
+      "country_name": "India",
+      "iata": "DEL",
+      "lat": 28.7041,
+      "lng": 77.1025,
+      "currency": "INR"
+    },
+    "mumbai": {
+      "name": "Mumbai",
+      "city_id": null,
+      "country_id": 105,
+      "country_name": "India",
+      "iata": "BOM",
+      "lat": 19.0760,
+      "lng": 72.8777,
+      "currency": "INR"
+    },
+    "bangalore": {
+      "name": "Bangalore",
+      "city_id": null,
+      "country_id": 105,
+      "country_name": "India",
+      "iata": "BLR",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "currency": "INR"
+    },
+    "chennai": {
+      "name": "Chennai",
+      "city_id": null,
+      "country_id": 105,
+      "country_name": "India",
+      "iata": "MAA",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "currency": "INR"
+    },
+    "hyderabad": {
+      "name": "Hyderabad",
+      "city_id": null,
+      "country_id": 105,
+      "country_name": "India",
+      "iata": "HYD",
+      "lat": 17.3850,
+      "lng": 78.4867,
+      "currency": "INR"
+    },
+    "kolkata": {
+      "name": "Kolkata",
+      "city_id": null,
+      "country_id": 105,
+      "country_name": "India",
+      "iata": "CCU",
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "currency": "INR"
+    },
+    "pune": {
+      "name": "Pune",
+      "city_id": null,
+      "country_id": 105,
+      "country_name": "India",
+      "iata": "PNQ",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "currency": "INR"
+    },
+    "ahmedabad": {
+      "name": "Ahmedabad",
+      "city_id": null,
+      "country_id": 105,
+      "country_name": "India",
+      "iata": "AMD",
+      "lat": 23.0225,
+      "lng": 72.5714,
+      "currency": "INR"
+    },
+    "kochi": {
+      "name": "Kochi",
+      "city_id": null,
+      "country_id": 105,
+      "country_name": "India",
+      "iata": "COK",
+      "lat": 9.9312,
+      "lng": 76.2673,
+      "currency": "INR"
+    },
+    "goa": {
+      "name": "Goa",
+      "city_id": null,
+      "country_id": 105,
+      "country_name": "India",
+      "iata": "GOI",
+      "lat": 15.2993,
+      "lng": 74.1240,
+      "currency": "INR"
+    },
+    "indore": {
+      "name": "Indore",
+      "city_id": null,
+      "country_id": 105,
+      "country_name": "India",
+      "iata": "IDR",
+      "lat": 22.7196,
+      "lng": 75.8577,
+      "currency": "INR"
+    },
+    "jaipur": {
+      "name": "Jaipur",
+      "city_id": null,
+      "country_id": 105,
+      "country_name": "India",
+      "iata": "JAI",
+      "lat": 26.9124,
+      "lng": 75.7873,
+      "currency": "INR"
+    },
+    "lucknow": {
+      "name": "Lucknow",
+      "city_id": null,
+      "country_id": 105,
+      "country_name": "India",
+      "iata": "LKO",
+      "lat": 26.8467,
+      "lng": 80.9462,
+      "currency": "INR"
+    }
+  },
+  "default_dubai_airport": {
+    "name": "Dubai International Airport",
+    "lat": 25.2532,
+    "lng": 55.3657,
+    "place_id": "ChIJB1zIKShoXz4RnbaTPPup7aU"
+  },
+  "country_aliases": {
+    "india": 105,
+    "uae": 213,
+    "united arab emirates": 213
+  },
+  "hotel_names": {
+    "206": "Citymax Hotel Bur Dubai",
+    "509": "Rove Downtown Dubai"
+  }
+}
